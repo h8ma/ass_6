@@ -1,0 +1,389 @@
+.navbar-brand {
+  font-size: 20px;
+}
+.btn-outline-success {
+  --bs-btn-color: #cbfe1c;
+  --bs-btn-border-color: #cbfe1c;
+  --bs-btn-hover-color: none;
+  --bs-btn-hover-bg: #cbfe1c;
+  --bs-btn-hover-border-color: #cbfe1c;
+  --bs-btn-focus-shadow-rgb: 25, 135, 84;
+  --bs-btn-active-color: black;
+  --bs-btn-active-bg: #cbfe1c;
+  --bs-btn-active-border-color: #cbfe1c;
+  --bs-btn-active-shadow: inset 0 3px 5px rgba(0, 0, 0, 0.125);
+  --bs-btn-disabled-color: #cbfe1c;
+  --bs-btn-disabled-bg: transparent;
+  --bs-btn-disabled-border-color: black;
+  --bs-gradient: none;
+  background-color: #cbfe1c;
+  color: black;
+  font-weight: 700;
+}
+.nav-link {
+  color: white;
+}
+.navbar {
+  --bs-navbar-color: white;
+  --bs-navbar-hover-color: #cbfe1c;
+  --bs-navbar-disabled-color: rgba(var(--bs-emphasis-color-rgb), 0.3);
+  --bs-navbar-active-color: #cbfe1c;
+}
+header h1 {
+  font-size: 3.75rem;
+  font-weight: 700;
+  color: white;
+  line-height: 4.6875rem;
+}
+header h1 .diff-color {
+  color: #cbfe1c;
+}
+#home {
+  background-image:
+    linear-gradient(rgba(0, 0, 0, 0.9), rgba(23, 29, 14, 0.9)),
+    url(../images-ass6/hero-bg.jpg);
+  background-position: center;
+  background-size: cover;
+  min-height: 100vh;
+}
+/* varaible  */
+:root {
+  --main-color: #cbfe1c;
+}
+
+/* varaible  */
+.secondary-f {
+  font-family: "Chakra Petch", sans-serif;
+}
+.main-f {
+  font-family: "Days One", sans-serif;
+}
+
+.main-c {
+  color: var(--main-color);
+}
+.main-bg {
+  background-color: var(--main-color);
+}
+.border {
+  border-color: var(--main-color) !important ;
+}
+.btn-primary {
+  --bs-btn-color: black;
+  --bs-btn-bg: var(--main-color);
+  --bs-btn-border-color: var(--main-color);
+  --bs-btn-focus-shadow-rgb: 49, 132, 253;
+  --bs-btn-active-color: black;
+  --bs-btn-active-border-color: var(--main-color);
+  --bs-btn-active-shadow: inset 0 3px 5px rgba(0, 0, 0, 0.125);
+  --bs-btn-disabled-color: black;
+  --bs-btn-disabled-bg: var(--main-color);
+  --bs-btn-disabled-border-color: var(--main-color);
+  --bs-btn-active-bg: var(--main-color);
+  --bs-btn-hover-color: black;
+  --bs-btn-hover-bg: var(--main-color);
+  --bs-btn-hover-border-color: var(--main-color);
+}
+@keyframes ahmed {
+  0% {
+    background-image: linear-gradient(
+      left to right,
+      rgba(0, 0, 0, 0.5),
+      rgba(255, 255, 255, 0.5)
+    );
+  }
+  100% {
+    background-image: linear-gradient(
+      right to left,
+      rgba(0, 0, 0, 0.5),
+      rgba(255, 255, 255, 0.5)
+    );
+  }
+}
+header .buttons .btn:hover {
+  animation-name: ahmed !important;
+  animation: linear infinite alternate !important;
+}
+.btn-outline-primary {
+  --bs-btn-color: var(--main-color);
+  --bs-btn-border-color: var(--main-color);
+  --bs-btn-hover-color: black;
+  --bs-btn-hover-bg: var(--main-color);
+  --bs-btn-hover-border-color: var(--main-color);
+  --bs-btn-focus-shadow-rgb: 13, 110, 253;
+  --bs-btn-active-color: black;
+  --bs-btn-active-bg: var(--main-color);
+  --bs-btn-active-border-color: var(--main-color);
+  --bs-btn-active-shadow: inset 0 3px 5px rgba(0, 0, 0, 0.125);
+  --bs-btn-disabled-color: var(--main-color);
+  --bs-btn-disabled-bg: transparent;
+  --bs-btn-disabled-border-color: var(--main-color);
+  --bs-gradient: none;
+}
+html {
+  scroll-behavior: smooth;
+}
+picture .badge {
+  position: absolute;
+  top: 900%;
+  width: 30%;
+  right: 75%;
+  border: grey 0.1875rem solid;
+}
+body {
+  background-color: black;
+}
+#home picture img {
+  height: 400px !important;
+  width: 100% !important;
+}
+.t-con-2 .badges {
+  transform: translate(0, -120%);
+  transition: all 0.2s;
+}
+.t-con-2:hover .badges {
+  transform: translate(0, 0%);
+}
+.t-con-2 h3 {
+  transform: translate(0, 120%);
+  transition: all 0.2s;
+}
+.t-con-2:hover h3 {
+  transform: translate(0, 0%);
+}
+.t-con-2 img {
+  transform: scale(1);
+  transition: all 0.3s;
+}
+.t-con-2:hover img {
+  transform: scale(1.1);
+}
+.title-head h2 {
+  font-size: 3rem;
+}
+.title-head #sh1 {
+}
+.title-head .p-head::after {
+  content: "";
+  background-image: linear-gradient(
+    to right,
+    rgba(255, 255, 255, 0) 30%,
+    var(--main-color)
+  );
+  height: 0.3125rem;
+  width: 12.5rem;
+  position: absolute;
+  top: 45%;
+  left: 28%;
+}
+.title-head .p-head::before {
+  content: "";
+  background-image: linear-gradient(
+    to left,
+    rgba(255, 255, 255, 0) 30%,
+    var(--main-color)
+  );
+  height: 0.3125rem;
+  width: 12.5rem;
+  position: absolute;
+  top: 45%;
+  right: 28%;
+}
+
+.btn-outline-secondary {
+  --bs-btn-color: #6c757d;
+  --bs-btn-border-color: #6c757d;
+  --bs-btn-hover-color: black;
+  --bs-btn-hover-bg: var(--main-color);
+  --bs-btn-hover-border-color: black;
+  --bs-btn-focus-shadow-rgb: 108, 117, 125;
+  --bs-btn-active-color: #fff;
+  --bs-btn-active-bg: #6c757d;
+  --bs-btn-active-border-color: #6c757d;
+  --bs-btn-active-shadow: inset 0 3px 5px rgba(0, 0, 0, 0.125);
+  --bs-btn-disabled-color: #6c757d;
+  --bs-btn-disabled-bg: transparent;
+  --bs-btn-disabled-border-color: #6c757d;
+  --bs-gradient: none;
+}
+#more-than .item {
+  background-color: #1a1a1a;
+  transition: all 0.3s ease-in-out;
+  position: relative;
+  border: #1e2939 2px solid;
+  aspect-ratio: 1;
+}
+#more-than .item:hover {
+  border: #cbfe1c 2px solid;
+}
+#more-than .item .icons-an {
+  position: absolute;
+  top: 0;
+  left: 0;
+  transform: rotate(225deg);
+  opacity: 0;
+}
+
+#more-than .item .icons-an-2 {
+  position: absolute;
+  bottom: 0;
+  right: 0;
+  opacity: 0;
+  transform: rotate(-320deg);
+}
+#more-than .item:hover .icons-an {
+  opacity: 1;
+}
+#more-than .item:hover .icons-an-2 {
+  opacity: 1;
+}
+#more-than .item .acction {
+  background-color: #1e2939;
+  border: #cbfe1c solid 2px;
+}
+
+#more-than .item:hover .acction {
+  background-color: #cbfe1c;
+  border: #1e2939 solid 2px;
+  color: #1e2939;
+}
+#more-than .light-par {
+  width: 50%;
+  height: 5px;
+  lighting-color: #fff;
+  /* box-shadow: 0px 0px 30px #cbfe1c; */
+  background-image: linear-gradient(to left, black, var(--main-color), black);
+}
+.light-par {
+  animation: glow 1s ease-in-out infinite alternate;
+}
+
+@-webkit-keyframes glow {
+  from {
+    box-shadow:
+      0 0 30px #cbfe1c,
+      0 0 40px #7aff06,
+      0 0 50px #7aff06,
+      0 0 60px #e60073,
+      0 0 70px #e60073;
+  }
+
+  to {
+    box-shadow:
+      0 0 30px #c6f064,
+      0 0 40px #c6f064,
+      0 0 50px #baff66,
+      0 0 60px #ff4da6,
+      0 0 70px #ff4da6,
+      0 0 80px #ff4da6;
+  }
+}
+@keyframes logos {
+  0% {
+    transform: translate(0, 0);
+  }
+
+  100% {
+    transform: translate(-100%, 0);
+  }
+}
+.logos-1 {
+  animation: logos 30s linear infinite;
+}
+@keyframes logos-2 {
+  0% {
+    transform: translate(-100%, 0);
+  }
+
+  100% {
+    transform: translate(0%, 0);
+  }
+}
+.logos-2 {
+  animation: logos-2 30s linear infinite;
+}
+.animation-par {
+  animation: glow 1s ease-in-out infinite alternate;
+}
+.sp-for-card {
+  position: absolute;
+  bottom: 30%;
+  right: -15%;
+}
+.backdrop {
+  backdrop-filter: grayscale(100%);
+  position: absolute;
+  inset: 0;
+  transition: all 0.5s;
+}
+.card:hover .backdrop {
+  bottom: 100%;
+}
+#contact-us {
+  background-color: #0e1420;
+}
+.detials {
+  background-color: #1e2939;
+}
+.detials .icon {
+  height: fit-content;
+}
+.details {
+  background-image: linear-gradient(to right, #c8fd23, #2be170);
+}
+#contact-us .form-control {
+  background-color: #364153;
+  border: #364153 1px solid;
+}
+#contact-us .form-control::placeholder {
+  color: white;
+  opacity: 75%;
+}
+#contact-us .form-select {
+  background-color: #364153;
+  border: #364153 1px solid;
+  color: white;
+}
+#contact-us .form-select ::selection {
+  color: white;
+}
+
+form {
+  background-color: #1e2939;
+}
+.hover-c {
+  transition: all ease-in-out;
+  color: #6c757d;
+}
+
+.hover-c:hover {
+  color: var(--main-color);
+}
+.horline {
+  height: 2px;
+  background-color: gray;
+  opacity: 50%;
+  border-radius: 10px;
+  margin-top: 30px;
+}
+
+@media screen and (max-width: 996px) {
+  .opacity-sm {
+    opacity: 1;
+  }
+  /* .animation-par {
+    display: none;
+  } */
+  #home picture img {
+    height: 300px !important;
+    width: 100% !important;
+  }
+}
+@media screen and (min-width: 766px) {
+  .sm-an-par {
+    display: none;
+  }
+}
+#our-games .picture img {
+  aspect-ratio: 1;
+}
